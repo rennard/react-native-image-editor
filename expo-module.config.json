@@ -1,0 +1,15 @@
+{
+  "name": "@thienmd/react-native-image-editor",
+  "platforms": [
+    "ios",
+    "android"
+  ],
+  "android": {
+    "reactPackages": [
+      "ui.photoeditor.RNPhotoEditorPackage"
+    ]
+  },
+  "ios": {
+    "modulesClassNames": []
+  }
+}

@@ -70,6 +70,12 @@ Please note that the API of this library might be different from `react-native-p
 
 > This library is supported React Native V61 and above
 
+### Expo Dev Client
+
+- Auto-linking is configured via `expo-module.config.json`, so the module is added automatically when you run `npx expo prebuild`, `expo run:ios`, or `expo run:android`.
+- Ensure `expo-modules-core` stays installed in your project (Expo apps include it by default). In bare React Native apps it is optional.
+- After installing the package, rebuild your native apps with `expo run:ios` / `expo run:android` (or `npx expo prebuild` followed by the platform-specific build) so the native dependencies are picked up.
+
 -   **iOS**
 
 > **iOS Prerequisite:** Please make sure `CocoaPods` is installed on your system
